@@ -5,8 +5,11 @@ import {
   BriefcaseBusiness,
   Building2,
   CarFront,
+  CalendarDays,
   ClipboardList,
+  FileBarChart,
   FileClock,
+  History,
   Megaphone,
   Package,
   Settings2,
@@ -30,7 +33,10 @@ export type ModuleId =
   | "instructions"
   | "salaries"
   | "permissions"
-  | "settings";
+  | "settings"
+  | "holidays"
+  | "reports"
+  | "activity";
 
 export type DashboardModule = {
   id: ModuleId;
@@ -52,6 +58,9 @@ export const dashboardModules: DashboardModule[] = [
   { id: "announcements", label: "إعلانات الشركة", icon: Megaphone, group: "management" },
   { id: "instructions", label: "تعليمات الشركة", icon: Archive, group: "management" },
   { id: "salaries", label: "إدارة الرواتب", icon: Banknote, group: "management" },
+  { id: "holidays", label: "الإجازات", icon: CalendarDays, group: "management" },
   { id: "permissions", label: "المستخدمون والصلاحيات", icon: ShieldCheck, group: "management" },
+  { id: "reports", label: "التقارير", icon: FileBarChart, group: "management" },
+  { id: "activity", label: "سجل النشاط", icon: History, group: "management" },
   { id: "settings", label: "إعدادات النظام", icon: Settings2, group: "management" },
 ];

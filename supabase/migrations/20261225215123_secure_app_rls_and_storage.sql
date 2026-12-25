@@ -1,0 +1,3 @@
+-- The initial APG rollout bundled the RLS and Storage statements with the
+-- preceding security migration. Keep this applied version in sync with
+-- Supabase migration history; do not replay the policies separately.
